@@ -1,0 +1,49 @@
+:root {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: 100vh;
+}
+
+.title {
+    text-align: center;
+    margin: 50px auto 80px auto;
+}
+
+.results {
+    background-color: #EFD2B0;
+    border-radius: 20px;
+    height: 400px;
+    width: 400px;
+    margin: 0 auto;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.option {
+    width: 40%;
+    margin: 60px 15px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 30px;
+    background-color: #1A3263;
+    transition: 0.3s ease-in-out;
+}
+
+.option:hover {
+    cursor: pointer;
+    transform: translateY(-20px);
+    box-shadow: 0px 2px 20px 1px rgba(84, 119, 146, 0.5);
+    transition: 0.3s ease-in-out;
+}
